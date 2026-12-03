@@ -3,7 +3,7 @@ import { NextResponse } from "next/server";
 export async function POST(request: Request) {
   try {
     const body = await request.json();
-    const { name, email, company, service, message, timeline } = body;
+    const { name, email, company, topic, service, message } = body;
 
     // Validate required fields
     if (!name || typeof name !== "string" || name.trim().length === 0) {
@@ -15,27 +15,26 @@ export async function POST(request: Request) {
 
     if (!email || typeof email !== "string" || !email.includes("@")) {
       return NextResponse.json(
-        { error: "A valid business email address is required." },
+        { error: "A valid email address is required." },
         { status: 400 }
       );
     }
 
     if (!message || typeof message !== "string" || message.trim().length < 10) {
       return NextResponse.json(
-        { error: "Please provide a brief description of your project (min 10 characters)." },
+        { error: "Please provide a brief message (min 10 characters)." },
         { status: 400 }
       );
     }
 
-    // Structured logging for enquiry tracking
+    // Structured logging for message tracking
     const inquiryPayload = {
       timestamp: new Date().toISOString(),
       name: name.trim(),
       email: email.trim().toLowerCase(),
       company: company ? company.trim() : null,
-      service: service || "General Inquiry",
+      topic: topic || service || "General Inquiry",
       message: message.trim(),
-      timeline: timeline || "Not specified",
     };
 
     console.log("[INQUIRY_RECEIVED]", JSON.stringify(inquiryPayload));
@@ -46,7 +45,7 @@ export async function POST(request: Request) {
     return NextResponse.json(
       {
         success: true,
-        message: "Thank you for reaching out. The RK TECHNOCRAFT engineering team has received your project details and will review them shortly.",
+        message: "Thank you for reaching out. The RK TECHNOCRAFT team has received your message and will respond shortly.",
         receivedAt: inquiryPayload.timestamp,
       },
       { status: 200 }

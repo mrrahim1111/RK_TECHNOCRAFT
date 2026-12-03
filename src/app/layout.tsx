@@ -2,23 +2,23 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "RK TECHNOCRAFT — Innovating Products • Scaling Services",
+  title: "RK TECHNOCRAFT — Innovating Products • Building Projects",
   description:
-    "We design, develop and engineer digital products and intelligent solutions that move businesses forward. Home of CampusGrow, Full-Stack Engineering, AI Solutions, and Startup MVPs.",
+    "We design, develop and engineer proprietary digital products and purposeful software projects. Home of CampusGrow and RK Technocraft engineering labs.",
   keywords: [
     "RK Technocraft",
     "CampusGrow",
-    "Product Development",
-    "AI Solutions",
-    "Full-Stack Development",
-    "Startup MVP",
-    "Software Engineering",
+    "Digital Products",
+    "Engineering Projects",
+    "EdTech",
+    "Full-Stack Engineering",
+    "Applied AI",
   ],
   authors: [{ name: "Rahim Khan", url: "https://rktechnocraft.com" }],
   openGraph: {
-    title: "RK TECHNOCRAFT — Innovating Products • Scaling Services",
+    title: "RK TECHNOCRAFT — Innovating Products • Building Projects",
     description:
-      "Ideas Deserve More Than Just Ideas. They Deserve Engineering. Discover RK Technocraft's products and digital solutions.",
+      "Ideas Deserve More Than Just Ideas. They Deserve Engineering. Explore RK Technocraft's digital products and flagship projects.",
     type: "website",
     locale: "en_US",
   },

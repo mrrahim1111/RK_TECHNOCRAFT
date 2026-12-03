@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Logo from "./Logo";
-import { navItems } from "@/data/content";
+import { navItems, siteConfig } from "@/data/content";
 import { Menu, X, ArrowRight, Sparkles } from "lucide-react";
 
 export default function Navbar() {
@@ -141,11 +141,11 @@ export default function Navbar() {
                 onClick={() => setMobileMenuOpen(false)}
                 className="w-full text-center py-3 rounded-xl text-sm font-bold text-white bg-[#0A201C] shadow-md shadow-[#0A201C]/20"
               >
-                Start a Project
+                Get in Touch
               </a>
               <div className="flex items-center justify-center gap-1.5 text-[11px] text-[#5A7370] tracking-widest uppercase font-semibold">
                 <Sparkles className="w-3 h-3 text-[#087E79]" />
-                <span>INNOVATING PRODUCTS • SCALING SERVICES</span>
+                <span>{siteConfig.tagline}</span>
               </div>
             </div>
           </div>

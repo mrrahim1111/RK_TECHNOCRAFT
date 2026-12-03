@@ -148,7 +148,7 @@ export default function Founder() {
 
                 <div className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#F0F5F4] border border-[#C7CED0] text-xs text-[#102D29] font-semibold shadow-xs">
                   <ShieldCheck className="w-4 h-4 text-[#43D6B0]" />
-                  <span>Engineering First &bull; Business Driven</span>
+                  <span>Engineering First &bull; Project Driven</span>
                 </div>
               </div>
             </div>

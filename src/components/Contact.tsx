@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { siteConfig } from "@/data/content";
 import InteractiveCard from "@/components/InteractiveCard";
 import {
@@ -22,31 +22,12 @@ export default function Contact() {
     name: "",
     email: "",
     company: "",
-    service: contact.services[0],
-    timeline: "Flexible / 1-3 months",
+    topic: contact.topics[0],
     message: "",
   });
 
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [statusMessage, setStatusMessage] = useState("");
-
-  useEffect(() => {
-    if (typeof window !== "undefined") {
-      const hash = window.location.hash;
-      if (hash.includes("service=")) {
-        const query = hash.split("service=")[1];
-        if (query) {
-          const decoded = decodeURIComponent(query);
-          const matched = contact.services.find(
-            (s) => s.toLowerCase().includes(decoded.toLowerCase()) || decoded.toLowerCase().includes(s.toLowerCase())
-          );
-          if (matched) {
-            setFormData((prev) => ({ ...prev, service: matched }));
-          }
-        }
-      }
-    }
-  }, [contact.services]);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -63,17 +44,16 @@ export default function Contact() {
       const data = await res.json();
 
       if (!res.ok) {
-        throw new Error(data.error || "Failed to submit project inquiry.");
+        throw new Error(data.error || "Failed to submit message.");
       }
 
       setStatus("success");
-      setStatusMessage(data.message || "Your project inquiry has been successfully received.");
+      setStatusMessage(data.message || "Your message has been successfully received.");
       setFormData({
         name: "",
         email: "",
         company: "",
-        service: contact.services[0],
-        timeline: "Flexible / 1-3 months",
+        topic: contact.topics[0],
         message: "",
       });
     } catch (err: unknown) {
@@ -157,10 +137,10 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-xs font-bold text-[#102D29] uppercase tracking-wider">
-                    NDA &amp; IP Protection
+                    Open to Collaborations
                   </p>
                   <p className="text-xs text-[#5A7370] mt-0.5">
-                    We maintain strict confidentiality for all client concepts, proprietary models, and discussions.
+                    We welcome thoughtful feedback, product ideas, and meaningful engineering conversations.
                   </p>
                 </div>
               </div>
@@ -171,10 +151,10 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-xs font-bold text-[#102D29] uppercase tracking-wider">
-                    Fast Technical Review
+                    Direct Engineering Response
                   </p>
                   <p className="text-xs text-[#5A7370] mt-0.5">
-                    Direct review by our engineering team within 24 business hours.
+                    Every message is read directly by our core engineering team.
                   </p>
                 </div>
               </div>
@@ -206,91 +186,73 @@ export default function Contact() {
 
                   <div>
                     <label className="block text-xs font-bold uppercase tracking-wider text-[#102D29] mb-2">
-                      Business Email <span className="text-[#087E79]">*</span>
+                      Email Address <span className="text-[#087E79]">*</span>
                     </label>
                     <input
                       type="email"
                       required
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      placeholder="name@company.com"
+                      placeholder="you@example.com"
                       className="w-full px-4 py-3 rounded-xl bg-white border border-[#087E79]/20 text-[#102D29] placeholder-[#5A7370]/50 text-sm focus:outline-none focus:border-[#087E79] focus:ring-2 focus:ring-[#087E79]/20 transition-all shadow-xs"
                     />
                   </div>
                 </div>
 
-                {/* Company Name & Timeline Row */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                  <div>
-                    <label className="block text-xs font-bold uppercase tracking-wider text-[#102D29] mb-2">
-                      Company / Organization <span className="text-[#5A7370] font-normal">(Optional)</span>
-                    </label>
-                    <div className="relative">
-                      <input
-                        type="text"
-                        value={formData.company}
-                        onChange={(e) => setFormData({ ...formData, company: e.target.value })}
-                        placeholder="e.g. Acme Labs"
-                        className="w-full px-4 py-3 rounded-xl bg-white border border-[#087E79]/20 text-[#102D29] placeholder-[#5A7370]/50 text-sm focus:outline-none focus:border-[#087E79] focus:ring-2 focus:ring-[#087E79]/20 transition-all shadow-xs"
-                      />
-                      <Building className="w-4 h-4 text-[#5A7370]/60 absolute right-3.5 top-3.5" />
-                    </div>
-                  </div>
-
-                  <div>
-                    <label className="block text-xs font-bold uppercase tracking-wider text-[#102D29] mb-2">
-                      Desired Timeline
-                    </label>
-                    <select
-                      value={formData.timeline}
-                      onChange={(e) => setFormData({ ...formData, timeline: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl bg-white border border-[#087E79]/20 text-[#102D29] text-sm focus:outline-none focus:border-[#087E79] focus:ring-2 focus:ring-[#087E79]/20 transition-all shadow-xs"
-                    >
-                      <option value="Immediate / < 1 month">Immediate / Next 4 weeks</option>
-                      <option value="1-3 months">1 to 3 months</option>
-                      <option value="3-6 months">3 to 6 months</option>
-                      <option value="Exploratory / Planning">Exploratory / Discovery</option>
-                    </select>
+                {/* Organization / Campus */}
+                <div>
+                  <label className="block text-xs font-bold uppercase tracking-wider text-[#102D29] mb-2">
+                    Organization / Campus <span className="text-[#5A7370] font-normal">(Optional)</span>
+                  </label>
+                  <div className="relative">
+                    <input
+                      type="text"
+                      value={formData.company}
+                      onChange={(e) => setFormData({ ...formData, company: e.target.value })}
+                      placeholder="e.g. University, Community, or Studio"
+                      className="w-full px-4 py-3 rounded-xl bg-white border border-[#087E79]/20 text-[#102D29] placeholder-[#5A7370]/50 text-sm focus:outline-none focus:border-[#087E79] focus:ring-2 focus:ring-[#087E79]/20 transition-all shadow-xs"
+                    />
+                    <Building className="w-4 h-4 text-[#5A7370]/60 absolute right-3.5 top-3.5" />
                   </div>
                 </div>
 
-                {/* Service of Interest */}
+                {/* Project / Topic of Interest */}
                 <div>
                   <label className="block text-xs font-bold uppercase tracking-wider text-[#102D29] mb-2">
-                    Service of Interest <span className="text-[#087E79]">*</span>
+                    Project / Topic of Interest <span className="text-[#087E79]">*</span>
                   </label>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                    {contact.services.map((srv) => {
-                      const isSelected = formData.service === srv;
+                    {contact.topics.map((topicItem) => {
+                      const isSelected = formData.topic === topicItem;
                       return (
                         <button
-                          key={srv}
+                          key={topicItem}
                           type="button"
-                          onClick={() => setFormData({ ...formData, service: srv })}
+                          onClick={() => setFormData({ ...formData, topic: topicItem })}
                           className={`text-left px-3.5 py-2.5 rounded-xl text-xs font-bold border transition-all duration-200 cursor-pointer ${
                             isSelected
                               ? "bg-[#087E79] border-[#087E79] text-white shadow-xs"
                               : "bg-white border-[#087E79]/15 text-[#405854] hover:border-[#087E79]/40 hover:text-[#102D29]"
                           }`}
                         >
-                          {srv}
+                          {topicItem}
                         </button>
                       );
                     })}
                   </div>
                 </div>
 
-                {/* Project Description */}
+                {/* Message */}
                 <div>
                   <label className="block text-xs font-bold uppercase tracking-wider text-[#102D29] mb-2">
-                    Project Description &amp; Technical Scope <span className="text-[#087E79]">*</span>
+                    Message <span className="text-[#087E79]">*</span>
                   </label>
                   <textarea
                     rows={4}
                     required
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    placeholder="Tell us about the product or problem you want to solve, desired tech stack, or specific features..."
+                    placeholder="Share your thoughts about our projects, CampusGrow feedback, or collaboration ideas..."
                     className="w-full px-4 py-3 rounded-xl bg-white border border-[#087E79]/20 text-[#102D29] placeholder-[#5A7370]/50 text-sm focus:outline-none focus:border-[#087E79] focus:ring-2 focus:ring-[#087E79]/20 transition-all resize-none shadow-xs"
                   />
                 </div>
@@ -300,7 +262,7 @@ export default function Contact() {
                   <div className="p-4 rounded-xl bg-[#43D6B0]/20 border border-[#087E79]/30 flex items-start gap-3 text-sm text-[#087E79]">
                     <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-0.5" />
                     <div>
-                      <p className="font-bold">Inquiry Transmitted Successfully</p>
+                      <p className="font-bold">Message Sent Successfully</p>
                       <p className="text-xs text-[#102D29] mt-0.5">{statusMessage}</p>
                     </div>
                   </div>
@@ -325,11 +287,11 @@ export default function Contact() {
                   {status === "loading" ? (
                     <>
                       <Loader2 className="w-4 h-4 animate-spin" />
-                      <span>Sending Your Details...</span>
+                      <span>Sending Your Message...</span>
                     </>
                   ) : (
                     <>
-                      <span>Submit Project Inquiry</span>
+                      <span>Send Message</span>
                       <Send className="w-4 h-4" />
                     </>
                   )}
@@ -337,7 +299,7 @@ export default function Contact() {
 
                 <div className="flex items-center justify-center gap-2 text-[11px] text-[#5A7370] font-medium">
                   <Sparkles className="w-3.5 h-3.5 text-[#087E79]" />
-                  <span>No obligation &bull; Directly routed to engineering leads</span>
+                  <span>Directly routed to the RK TECHNOCRAFT engineering team</span>
                 </div>
               </form>
             </InteractiveCard>

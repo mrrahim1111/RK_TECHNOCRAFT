@@ -34,10 +34,10 @@ export default function WhyUs() {
             Our Working Philosophy
           </div>
           <h2 className="text-3xl sm:text-5xl font-extrabold text-[#102D29] tracking-tight max-w-3xl">
-            Why Partner With RK TECHNOCRAFT
+            How RK TECHNOCRAFT Engineers Projects
           </h2>
           <p className="mt-4 text-base sm:text-lg text-[#405854] max-w-2xl text-balance">
-            We operate with engineering discipline, business empathy, and a product builder&apos;s mindset to deliver software that endures.
+            We build with engineering discipline, user empathy, and a product builder&apos;s mindset to craft software that endures.
           </p>
         </div>
 
@@ -76,10 +76,10 @@ export default function WhyUs() {
                 Core Commitment
               </span>
               <h3 className="text-xl font-bold text-[#102D29] mb-3">
-                No Black Boxes. Full Transparency.
+                Clean Architecture. Enduring Craft.
               </h3>
               <p className="text-sm text-[#405854] leading-relaxed">
-                You own 100% of your source code, architectural documentation, and production deployments. We build software assets that your team can run and scale indefinitely.
+                Every project is engineered with clean abstractions, thorough documentation, and resilient production deployments built to evolve over time.
               </p>
             </div>
 

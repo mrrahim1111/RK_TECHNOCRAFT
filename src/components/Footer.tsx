@@ -1,7 +1,7 @@
 "use client";
 
 import Logo from "./Logo";
-import { siteConfig, navItems, services, products } from "@/data/content";
+import { siteConfig, navItems, products } from "@/data/content";
 import { ArrowUp, Mail, MapPin } from "lucide-react";
 
 export default function Footer() {
@@ -24,7 +24,7 @@ export default function Footer() {
             <Logo variant="full" size="md" />
 
             <p className="text-sm text-[#405854] max-w-sm leading-relaxed">
-              RK TECHNOCRAFT is a technology company developing proprietary digital products and engineering scalable software solutions for businesses and startups.
+              RK TECHNOCRAFT is a technology company developing proprietary digital products and engineering original software projects.
             </p>
 
             <div className="pt-2 flex items-center gap-3 text-sm text-[#405854]">
@@ -79,7 +79,7 @@ export default function Footer() {
           </div>
 
           {/* Quick Navigation (Column 2) */}
-          <div className="lg:col-span-2 space-y-4">
+          <div className="lg:col-span-3 space-y-4">
             <h4 className="text-xs font-mono font-bold uppercase tracking-widest text-[#087E79]">
               Navigation
             </h4>
@@ -97,44 +97,16 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Engineering Services (Column 3) */}
-          <div className="lg:col-span-3 space-y-4">
+          {/* Projects & Contact (Column 3) */}
+          <div className="lg:col-span-4 space-y-4">
             <h4 className="text-xs font-mono font-bold uppercase tracking-widest text-[#087E79]">
-              Services
-            </h4>
-            <ul className="space-y-2.5">
-              {services.map((srv) => (
-                <li key={srv.id}>
-                  <a
-                    href={`#services`}
-                    className="text-xs sm:text-sm text-[#405854] hover:text-[#087E79] font-medium transition-colors block"
-                  >
-                    {srv.title}
-                  </a>
-                </li>
-              ))}
-              <li className="pt-2">
-                <a
-                  href="#contact"
-                  className="text-xs text-[#087E79] font-bold hover:underline flex items-center gap-1"
-                >
-                  <span>Request Custom Architecture</span>
-                  <span>&rarr;</span>
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          {/* Products & Inquiries (Column 4) */}
-          <div className="lg:col-span-2 space-y-4">
-            <h4 className="text-xs font-mono font-bold uppercase tracking-widest text-[#087E79]">
-              Products
+              Projects
             </h4>
             <ul className="space-y-2.5">
               {products.map((p) => (
                 <li key={p.id}>
                   <a
-                    href="#products"
+                    href="#projects"
                     className="text-xs sm:text-sm text-[#405854] hover:text-[#087E79] font-medium transition-colors flex items-center gap-1.5"
                   >
                     <span className="w-1.5 h-1.5 rounded-full bg-[#087E79]" />
@@ -142,7 +114,6 @@ export default function Footer() {
                   </a>
                 </li>
               ))}
-
             </ul>
 
             <div className="pt-4 border-t border-black/5 space-y-2">

@@ -158,7 +158,7 @@ export default function Hero() {
         <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-[#F0F5F4] border border-[#087E79]/20 shadow-xs mb-8">
           <span className="w-2 h-2 rounded-full bg-[#43D6B0] animate-pulse" />
           <span className="text-[11px] sm:text-xs font-bold tracking-wider uppercase text-[#087E79]">
-            INNOVATING PRODUCTS &bull; SCALING SERVICES
+            {siteConfig.tagline}
           </span>
         </div>
 
@@ -178,38 +178,38 @@ export default function Hero() {
         {/* Interactive Feature Pills / Chips Row */}
         <div className="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-10 max-w-4xl">
           <a
-            href="#products"
+            href="#projects"
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-[#C7CED0] text-xs font-semibold text-[#102D29] shadow-xs hover:border-[#43D6B0] hover:shadow-md hover:shadow-[#43D6B0]/20 hover:-translate-y-0.5 transition-all duration-300 group cursor-pointer"
           >
             <span className="w-2 h-2 rounded-full bg-[#43D6B0] group-hover:scale-125 transition-transform" />
-            <span className="group-hover:text-[#087E79] transition-colors">Flagship Product: CampusGrow</span>
+            <span className="group-hover:text-[#087E79] transition-colors">Flagship Project: CampusGrow</span>
             <span className="text-[10px] text-[#5A7370] opacity-0 group-hover:opacity-100 transition-opacity">&rarr;</span>
           </a>
 
           <a
-            href="#services"
+            href="#projects"
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-[#C7CED0] text-xs font-semibold text-[#102D29] shadow-xs hover:border-[#087E79] hover:shadow-md hover:shadow-[#087E79]/20 hover:-translate-y-0.5 transition-all duration-300 group cursor-pointer"
           >
             <span className="w-2 h-2 rounded-full bg-[#087E79] group-hover:scale-125 transition-transform" />
-            <span className="group-hover:text-[#087E79] transition-colors">Full-Stack Web Architectures</span>
+            <span className="group-hover:text-[#087E79] transition-colors">EdTech &amp; Learning Platforms</span>
             <span className="text-[10px] text-[#5A7370] opacity-0 group-hover:opacity-100 transition-opacity">&rarr;</span>
           </a>
 
           <a
-            href="#services"
+            href="#about"
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-[#C7CED0] text-xs font-semibold text-[#102D29] shadow-xs hover:border-[#43D6B0] hover:shadow-md hover:shadow-[#43D6B0]/20 hover:-translate-y-0.5 transition-all duration-300 group cursor-pointer"
           >
             <span className="w-2 h-2 rounded-full bg-[#43D6B0] group-hover:scale-125 transition-transform" />
-            <span className="group-hover:text-[#087E79] transition-colors">Applied AI &amp; RAG Systems</span>
+            <span className="group-hover:text-[#087E79] transition-colors">Applied AI &amp; Product Labs</span>
             <span className="text-[10px] text-[#5A7370] opacity-0 group-hover:opacity-100 transition-opacity">&rarr;</span>
           </a>
 
           <a
-            href="#services"
+            href="#about"
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-[#C7CED0] text-xs font-semibold text-[#102D29] shadow-xs hover:border-[#087E79] hover:shadow-md hover:shadow-[#087E79]/20 hover:-translate-y-0.5 transition-all duration-300 group cursor-pointer"
           >
             <span className="w-2 h-2 rounded-full bg-[#8E9A9D] group-hover:scale-125 transition-transform" />
-            <span className="group-hover:text-[#087E79] transition-colors">High-Velocity Startup MVPs</span>
+            <span className="group-hover:text-[#087E79] transition-colors">Full-Stack Web Engineering</span>
             <span className="text-[10px] text-[#5A7370] opacity-0 group-hover:opacity-100 transition-opacity">&rarr;</span>
           </a>
         </div>
@@ -217,18 +217,18 @@ export default function Hero() {
         {/* CTAs Row (Dark Pill Button + Bordered Button, just like the reference screenshot) */}
         <div className="flex flex-col sm:flex-row items-center gap-4 mb-10">
           <a
-            href="#contact"
+            href="#projects"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full text-sm font-bold text-white bg-[#0A201C] hover:bg-[#087E79] shadow-lg shadow-[#0A201C]/20 transition-all transform hover:-translate-y-0.5 cursor-pointer"
           >
-            <span>Start a Project</span>
+            <span>Explore Our Projects</span>
             <ArrowRight className="w-4 h-4 text-[#43D6B0]" />
           </a>
 
           <a
-            href="#products"
+            href="#contact"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full text-sm font-bold text-[#102D29] bg-white hover:bg-[#F0F5F4] border border-[#C7CED0] hover:border-[#087E79] shadow-xs transition-all cursor-pointer"
           >
-            <span>Explore Our Products</span>
+            <span>Get in Touch</span>
             <ChevronRight className="w-4 h-4 text-[#087E79]" />
           </a>
         </div>

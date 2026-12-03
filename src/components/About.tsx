@@ -44,14 +44,14 @@ export default function About() {
           </p>
         </div>
 
-        {/* Dual Engine Model (Products + Services) */}
+        {/* Project & Engineering Focus */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
-          {/* Division 01 */}
+          {/* Focus 01 */}
           <InteractiveCard className="glass-panel-silver-mint p-8 sm:p-10 rounded-3xl relative overflow-hidden group shadow-md hover:shadow-2xl">
             <div className="absolute top-0 right-0 w-48 h-48 bg-[#43D6B0]/15 rounded-full blur-3xl group-hover:bg-[#43D6B0]/30 transition-all duration-500" />
             <div className="flex items-center justify-between mb-6">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#43D6B0]/20 text-[#087E79] text-xs font-bold uppercase tracking-wider border border-[#43D6B0]/30">
-                Division 01 &bull; Products
+                Focus 01 &bull; Flagship Projects
               </div>
               <div className="w-12 h-12 rounded-2xl overflow-hidden border-2 border-[#C7CED0] shadow-sm flex-shrink-0 group-hover:scale-110 group-hover:border-[#43D6B0] transition-all bg-[#08201B]">
                 <Image
@@ -64,10 +64,10 @@ export default function About() {
               </div>
             </div>
             <h3 className="text-2xl sm:text-3xl font-extrabold text-[#102D29] mb-3 group-hover:text-[#087E79] transition-colors">
-              Proprietary Digital Products
+              Proprietary Digital Projects
             </h3>
             <p className="text-[#405854] leading-relaxed mb-6 text-sm sm:text-base">
-              We conceptualize, engineer, and operate our own software products from scratch. Our flagship learning platform, <strong className="text-[#102D29]">CampusGrow</strong>, demonstrates our dedication to solving real problems with intuitive design and solid engineering.
+              We conceptualize, engineer, and operate our own software projects from scratch. Our flagship learning platform, <strong className="text-[#102D29]">CampusGrow</strong>, demonstrates our dedication to solving real problems with intuitive design and solid engineering.
             </p>
             <div className="space-y-3">
               <div className="flex items-center gap-3 text-sm text-[#102D29] font-medium p-2 rounded-xl bg-white/60 border border-[#C7CED0]/50 group-hover:border-[#43D6B0]/60 transition-colors">
@@ -85,30 +85,30 @@ export default function About() {
             </div>
           </InteractiveCard>
 
-          {/* Division 02 */}
+          {/* Focus 02 */}
           <InteractiveCard className="glass-panel-silver-mint p-8 sm:p-10 rounded-3xl relative overflow-hidden group shadow-md hover:shadow-2xl">
             <div className="absolute top-0 right-0 w-48 h-48 bg-[#087E79]/15 rounded-full blur-3xl group-hover:bg-[#087E79]/30 transition-all duration-500" />
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#087E79]/15 text-[#087E79] text-xs font-bold uppercase tracking-wider mb-6 border border-[#087E79]/20">
-              Division 02 &bull; Services
+              Focus 02 &bull; Engineering Lab
             </div>
             <h3 className="text-2xl sm:text-3xl font-extrabold text-[#102D29] mb-3 group-hover:text-[#087E79] transition-colors">
-              Technology &amp; Scaling Services
+              In-House Platforms &amp; R&amp;D
             </h3>
             <p className="text-[#405854] leading-relaxed mb-6 text-sm sm:text-base">
-              We partner with businesses, ambitious founders, and teams to build high-performance software. Rather than acting as a detached vendor, we serve as a rigorous engineering partner invested in the long-term viability of your product.
+              Beyond our flagship releases, our engineering lab experiments with full-stack architectures, applied AI systems, and practical developer tools — turning promising ideas into working, real-world projects.
             </p>
             <div className="space-y-3">
               <div className="flex items-center gap-3 text-sm text-[#102D29] font-medium p-2 rounded-xl bg-white/60 border border-[#C7CED0]/50 group-hover:border-[#087E79]/60 transition-colors">
                 <CheckCircle2 className="w-4 h-4 text-[#087E79] flex-shrink-0" />
-                <span>Full-Stack web &amp; enterprise platforms</span>
+                <span>Full-stack web platforms &amp; interactive tools</span>
               </div>
               <div className="flex items-center gap-3 text-sm text-[#102D29] font-medium p-2 rounded-xl bg-white/60 border border-[#C7CED0]/50 group-hover:border-[#087E79]/60 transition-colors">
                 <CheckCircle2 className="w-4 h-4 text-[#087E79] flex-shrink-0" />
-                <span>Applied AI systems, RAG &amp; intelligent workflows</span>
+                <span>Applied AI workflows &amp; intelligent automation</span>
               </div>
               <div className="flex items-center gap-3 text-sm text-[#102D29] font-medium p-2 rounded-xl bg-white/60 border border-[#C7CED0]/50 group-hover:border-[#087E79]/60 transition-colors">
                 <CheckCircle2 className="w-4 h-4 text-[#087E79] flex-shrink-0" />
-                <span>High-velocity startup MVPs built on production standards</span>
+                <span>High-velocity prototypes evolved into full products</span>
               </div>
             </div>
           </InteractiveCard>
@@ -123,7 +123,7 @@ export default function About() {
             </div>
             <h4 className="text-xl font-bold text-[#102D29] mb-3 group-hover:text-[#087E79] transition-colors">Our Vision</h4>
             <p className="text-sm text-[#405854] leading-relaxed">
-              To be an enduring technology powerhouse recognized for creating impactful digital products and setting benchmarks in software craftsmanship, reliability, and business impact.
+              To be an enduring technology powerhouse recognized for creating impactful digital products and setting benchmarks in software craftsmanship, reliability, and real-world value.
             </p>
           </InteractiveCard>
 
@@ -134,7 +134,7 @@ export default function About() {
             </div>
             <h4 className="text-xl font-bold text-[#102D29] mb-3 group-hover:text-[#087E79] transition-colors">Our Mission</h4>
             <p className="text-sm text-[#405854] leading-relaxed">
-              To transform raw concepts into resilient, scalable digital systems by uniting product vision, modern architectural practices, and applied intelligence for forward-looking businesses.
+              To transform raw concepts into resilient, scalable digital projects by uniting product vision, modern architectural practices, and applied intelligence.
             </p>
           </InteractiveCard>
 
@@ -145,7 +145,7 @@ export default function About() {
             </div>
             <h4 className="text-xl font-bold text-[#102D29] mb-3 group-hover:text-[#087E79] transition-colors">Our Approach</h4>
             <p className="text-sm text-[#405854] leading-relaxed">
-              We eliminate technical debt before it starts. We prioritize clean abstractions, verified engineering benchmarks, and clear business alignment over buzzwords and over-engineering.
+              We eliminate technical debt before it starts. We prioritize clean abstractions, verified engineering benchmarks, and thoughtful product craft over buzzwords and over-engineering.
             </p>
           </InteractiveCard>
         </div>
@@ -158,11 +158,11 @@ export default function About() {
           </div>
           <div className="flex items-center gap-3">
             <Zap className="w-5 h-5 text-[#087E79]" />
-            <span className="text-sm font-bold text-[#102D29]">Zero Vendor Lock-In Mindset</span>
+            <span className="text-sm font-bold text-[#102D29]">Clean Scalable Systems</span>
           </div>
           <div className="flex items-center gap-3">
             <CheckCircle2 className="w-5 h-5 text-[#087E79]" />
-            <span className="text-sm font-bold text-[#102D29]">Full IP &amp; Code Ownership</span>
+            <span className="text-sm font-bold text-[#102D29]">User-First Product Design</span>
           </div>
         </div>
       </div>

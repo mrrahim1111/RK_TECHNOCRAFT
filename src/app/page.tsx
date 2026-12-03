@@ -1,7 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
-import Services from "@/components/Services";
 import Products from "@/components/Products";
 import Founder from "@/components/Founder";
 import Contact from "@/components/Contact";
@@ -23,10 +22,7 @@ export default function Home() {
       {/* About Section */}
       <About />
 
-      {/* Interactive Services Section */}
-      <Services />
-
-      {/* CampusGrow Product Showcase */}
+      {/* CampusGrow Flagship Project Showcase */}
       <Products />
 
       {/* Founder Section */}

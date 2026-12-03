@@ -3,17 +3,6 @@ export interface NavItem {
   href: string;
 }
 
-export interface ServiceItem {
-  id: string;
-  title: string;
-  subtitle: string;
-  description: string;
-  tag: string;
-  capabilities: string[];
-  techStack: string[];
-  deliverables: string[];
-}
-
 export interface ProductItem {
   id: string;
   name: string;
@@ -47,13 +36,13 @@ export interface TechItem {
 export const siteConfig = {
   name: "RK TECHNOCRAFT",
   legalName: "RK Technocraft",
-  tagline: "INNOVATING PRODUCTS • SCALING SERVICES",
+  tagline: "INNOVATING PRODUCTS • BUILDING PROJECTS",
   heroHeadline: "Ideas Deserve More Than Just Ideas. They Deserve Engineering.",
   heroSubheadline:
-    "We design, develop and engineer digital products and intelligent solutions that move businesses forward.",
+    "We design, develop and engineer proprietary digital products and purposeful software projects built for real-world impact.",
   aboutHeadline: "Engineering Ideas Into Impact.",
   aboutSummary:
-    "RK TECHNOCRAFT is a modern technology company operating at the intersection of high-velocity product innovation and mission-critical technology services. We build our own digital products while partnering with businesses, startups, and entrepreneurs to architect scalable digital solutions.",
+    "RK TECHNOCRAFT is a modern technology studio dedicated to building proprietary digital products and engineering original software projects from the ground up.",
   founder: {
     name: "Rahim Khan",
     role: "Founder",
@@ -64,9 +53,9 @@ export const siteConfig = {
       instagram: "https://www.instagram.com/mr_rahim_1111/"
     },
     note: [
-      "When we founded RK TECHNOCRAFT, the vision was clear: to avoid becoming another superficial software vendor, and instead build an authentic engineering powerhouse that creates real digital products while providing organizations with the technical rigor they need to scale.",
-      "In a technology landscape full of hype, true business value is created through dependable architectures, clean design, and purpose-built solutions. Whether we are building our flagship products like CampusGrow or collaborating with visionary founders on their MVPs, our standard remains uncompromising.",
-      "We treat every line of code, every system design, and every product interaction as an engineering craft. If you have a bold idea that demands genuine technical execution, we are here to build it with you."
+      "When we founded RK TECHNOCRAFT, the vision was clear: to build an authentic engineering studio focused on creating meaningful digital products and ambitious technology projects from the ground up.",
+      "In a technology landscape full of hype, lasting impact comes from dependable architectures, clean design, and purpose-built engineering. Through flagship projects like CampusGrow and our ongoing product labs, our standard remains uncompromising.",
+      "We treat every line of code, every system design, and every product interaction as an engineering craft — turning bold ideas into live, scalable projects."
     ]
   },
   socials: {
@@ -75,15 +64,15 @@ export const siteConfig = {
     instagram: "https://www.instagram.com/rk_technocraft.official/"
   },
   contact: {
-    heading: "Have an Idea? Let's Build It.",
-    subheading: "Whether you need a full-stack product, an AI-powered pipeline, or a high-velocity startup MVP, let's discuss your engineering requirements.",
+    heading: "Have an Idea or Question? Let's Connect.",
+    subheading: "Want to learn more about CampusGrow, share feedback on our projects, or connect with our team? Reach out directly.",
     emailPlaceholder: "support.rk.technocraft@gmail.com",
     location: "Global Engineering & Technology Operations",
-    services: [
-      "Full-Stack Development",
-      "AI Solutions & RAG",
-      "Startup MVP Development",
-      "Custom Enterprise Engineering"
+    topics: [
+      "CampusGrow Platform",
+      "Project Collaboration",
+      "Product Feedback",
+      "General Inquiry"
     ]
   }
 };
@@ -91,79 +80,9 @@ export const siteConfig = {
 export const navItems: NavItem[] = [
   { label: "Home", href: "#hero" },
   { label: "About", href: "#about" },
-  { label: "Services", href: "#services" },
-  { label: "Products", href: "#products" },
+  { label: "Projects", href: "#projects" },
   { label: "Founder", href: "#founder" },
   { label: "Contact", href: "#contact" }
-];
-
-export const services: ServiceItem[] = [
-  {
-    id: "full-stack",
-    title: "Full-Stack Development",
-    subtitle: "Enterprise Platforms & Scalable Systems",
-    tag: "Core Engineering",
-    description:
-      "We architect, build, and deploy high-performance web applications, resilient backend architectures, and custom digital platforms engineered to scale seamlessly under heavy user demand.",
-    capabilities: [
-      "Modern Web Applications (Next.js, React, TypeScript)",
-      "High-Throughput APIs & Microservices (Node.js, Express, REST/GraphQL)",
-      "Relational & Document Databases (PostgreSQL, Supabase)",
-      "Cloud Infrastructure, Containerization & CI/CD Pipelines",
-      "Robust Performance Optimization & Security Hardening"
-    ],
-    techStack: ["Next.js", "TypeScript", "Node.js", "PostgreSQL", "Supabase", "Tailwind CSS"],
-    deliverables: [
-      "End-to-end production source code with TypeScript safety",
-      "Scalable database schemas & automated migration pipelines",
-      "Comprehensive API documentation & integration specs",
-      "Automated deployment & observability configuration"
-    ]
-  },
-  {
-    id: "ai-solutions",
-    title: "AI Solutions",
-    subtitle: "RAG Systems & Intelligent Automation",
-    tag: "Applied Intelligence",
-    description:
-      "We empower business workflows with real-world artificial intelligence, designing Retrieval-Augmented Generation (RAG) engines, cognitive automation agents, and custom LLM integrations.",
-    capabilities: [
-      "Retrieval-Augmented Generation (RAG) & Semantic Knowledge Retrieval",
-      "LLM Application Orchestration (LangChain, Custom Agent Frameworks)",
-      "Intelligent Workflow Automation & Multi-System Glue (n8n, Event Hooks)",
-      "Vector Embeddings, Hybrid Search & Enterprise Data Connectors",
-      "Private & Secure AI Model Deployments with Strict Privacy Guards"
-    ],
-    techStack: ["LangChain", "RAG", "n8n", "Vector DBs", "PostgreSQL pgvector", "Next.js"],
-    deliverables: [
-      "Production-ready RAG pipelines connected to company data",
-      "Automated autonomous multi-step workflow routines",
-      "Semantic search interfaces & custom conversational assistants",
-      "Cost-optimized inference benchmarks & token guardrails"
-    ]
-  },
-  {
-    id: "startup-mvp",
-    title: "Startup MVP Development",
-    subtitle: "From Concept to Market-Ready Product",
-    tag: "High-Velocity Launch",
-    description:
-      "We partner with ambitious startups and founders to transform raw concepts into scalable, investor-ready MVPs through disciplined roadmap planning, rapid sprint execution, and user-centric iteration.",
-    capabilities: [
-      "Product Architecture & Technical Feasibility Scoping",
-      "Rapid Agile Sprint Development with Core Feature Focus",
-      "Scalable Foundation (Zero throwaway code when transitioning to V1)",
-      "Authentication, Payments, Analytics & User Onboarding Flows",
-      "Post-Launch Feedback Loops, Metrics & Iteration Roadmaps"
-    ],
-    techStack: ["Next.js", "Supabase", "Tailwind CSS", "Node.js", "Stripe/Payments", "Flutter"],
-    deliverables: [
-      "Functional, polished MVP ready for user onboarding and seed pitch",
-      "Modular codebase prepared for rapid future feature scaling",
-      "Configured production telemetry & user analytics tracking",
-      "Complete deployment setup with zero vendor lock-in"
-    ]
-  }
 ];
 
 export const products: ProductItem[] = [
@@ -300,30 +219,30 @@ export const whyUsPrinciples = [
     number: "01",
     title: "Product-Focused Thinking",
     description:
-      "Because we build and maintain our own proprietary products, we understand user retention, product lifecycle, and business ROI from the inside out — not just as contractors."
+      "We build and maintain our own proprietary projects from the ground up, focusing deeply on user retention, product lifecycle, and genuine real-world usefulness."
   },
   {
     number: "02",
-    title: "Business-Oriented Engineering",
+    title: "Purpose-Driven Engineering",
     description:
-      "We don't engineer complexity for the sake of it. Every architecture decision and technology choice is measured against business viability, speed-to-market, and maintenance efficiency."
+      "We don't engineer complexity for the sake of it. Every architecture decision and technology choice is measured against usability, reliability, and long-term maintainability."
   },
   {
     number: "03",
     title: "Practical Innovation",
     description:
-      "We avoid artificial intelligence theater and hype. We deploy production-tested AI models, RAG pipelines, and automation flows that solve actual operational friction."
+      "We avoid artificial intelligence theater and hype. We build tested software systems, intelligent workflows, and modern learning tools that solve actual problems."
   },
   {
     number: "04",
     title: "Scalable Architecture",
     description:
-      "From database indexing to serverless edge routing, we architect systems that handle 10x growth without demanding complete code rewrites."
+      "From database indexing to serverless edge routing, we architect our projects to grow smoothly without demanding complete rewrites."
   },
   {
     number: "05",
     title: "Continuous Iteration & Craftsmanship",
     description:
-      "Software is a living craft. We champion disciplined code reviews, automated CI/CD safety checks, and relentless refinement across design and execution."
+      "Software is a living craft. We champion disciplined code quality, automated safety checks, and continuous refinement across design and execution."
   }
 ];

@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { siteConfig } from "@/data/content";
 
 interface LogoProps {
   variant?: "full" | "icon" | "minimal";
@@ -62,7 +63,7 @@ export default function Logo({
 
           {withTagline && (
             <span className="text-[8.5px] sm:text-[9.5px] tracking-[0.16em] uppercase text-[#5A7370] font-semibold mt-1 leading-none">
-              INNOVATING PRODUCTS <span className="text-[#087E79] mx-0.5">•</span> SCALING SERVICES
+              {siteConfig.tagline}
             </span>
           )}
         </div>

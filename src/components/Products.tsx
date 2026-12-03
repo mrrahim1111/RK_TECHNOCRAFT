@@ -10,7 +10,6 @@ import {
   Compass,
   BarChart3,
   FolderGit2,
-  CheckCircle2,
   ExternalLink,
   Laptop,
   Terminal,
@@ -44,7 +43,7 @@ export default function Products() {
   };
 
   return (
-    <section id="products" className="relative py-28 bg-transparent overflow-hidden">
+    <section id="projects" className="relative py-28 bg-transparent overflow-hidden">
       {/* Seamless Shading Edge Connectors */}
       <div className="absolute top-0 left-0 right-0 h-28 pointer-events-none edge-shading-top z-0" />
       <div className="absolute bottom-0 left-0 right-0 h-28 pointer-events-none edge-shading-bottom z-0" />
@@ -76,22 +75,22 @@ export default function Products() {
         <div className="flex flex-col items-center text-center mb-16">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full badge-silver-mint text-[#087E79] text-xs font-bold uppercase tracking-wider mb-4 shadow-sm">
             <Sparkles className="w-3.5 h-3.5 text-[#43D6B0]" />
-            <span>Product Division &bull; Flagship Showcase</span>
+            <span>Projects &bull; Flagship Showcase</span>
           </div>
           <h2 className="text-3xl sm:text-5xl font-extrabold text-[#102D29] tracking-tight max-w-3xl">
-            Proprietary Products Engineered In-House
+            Projects Engineered In-House
           </h2>
           <p className="mt-4 text-base sm:text-lg text-[#405854] max-w-2xl text-balance">
-            We don&apos;t just consult; we build. Explore our flagship software products engineered to solve real-world industry and learning challenges.
+            Explore our flagship software projects and digital platforms engineered to solve real-world learning and technology challenges.
           </p>
         </div>
 
-        {/* Flagship Product Showcase: CampusGrow */}
+        {/* Flagship Project Showcase: CampusGrow */}
         <div className="glass-panel-silver-mint rounded-3xl p-8 sm:p-12 lg:p-16 relative overflow-hidden shadow-2xl mb-16">
           {/* Dual Tone Silver & Mint Corner Badge */}
           <div className="absolute top-6 right-6 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-white via-[#F0F5F4] to-white border border-[#C7CED0] text-[#087E79] text-xs font-bold uppercase tracking-wider shadow-sm">
             <span className="w-2 h-2 rounded-full bg-[#43D6B0] animate-ping" />
-            <span>Flagship Product 01</span>
+            <span>Flagship Project 01</span>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -184,7 +183,7 @@ export default function Products() {
               {/* View Switcher Controls */}
               <div className="pt-2 flex items-center gap-3">
                 <span className="text-xs font-bold text-[#5A7370] uppercase tracking-wider">
-                  Product Preview:
+                  Project Preview:
                 </span>
                 <div className="inline-flex p-1 rounded-xl bg-[#F0F5F4] border border-[#C7CED0]/60">
                   <button
@@ -218,7 +217,7 @@ export default function Products() {
               <div className="pt-2 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-t border-black/5">
                 <div>
                   <p className="text-xs font-bold text-[#102D29]">
-                    CampusGrow is a product by <span className="text-[#087E79]">RK TECHNOCRAFT</span>.
+                    CampusGrow is a project by <span className="text-[#087E79]">RK TECHNOCRAFT</span>.
                   </p>
                   <p className="text-[11px] text-[#5A7370] italic">
                     &ldquo;{flagship.motto}&rdquo;
@@ -394,7 +393,7 @@ export default function Products() {
                             </div>
                             <div>
                               <p className="text-xs font-bold text-[#102D29]">Modern Web &amp; API Architecture</p>
-                              <p className="text-[11px] text-[#5A7370]">Next.js, TypeScript, RESTful Services</p>
+                              <p className="text-[11px] text-[#5A7370]">Next.js, TypeScript, RESTful APIs</p>
                             </div>
                           </div>
                           <span className="text-[11px] font-mono text-[#087E79] font-bold">IN PROGRESS</span>
@@ -474,7 +473,7 @@ export default function Products() {
                         <span className="w-2 h-2 rounded-full bg-[#43D6B0]" />
                         <span>Sync Engine: Active</span>
                       </span>
-                      <span>RK Technocraft Product Labs</span>
+                      <span>RK Technocraft Project Labs</span>
                     </div>
                   </div>
                 </div>
