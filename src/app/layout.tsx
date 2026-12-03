@@ -4,21 +4,20 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "RK TECHNOCRAFT — Innovating Products • Building Projects",
   description:
-    "We design, develop and engineer proprietary digital products and purposeful software projects. Home of CampusGrow and RK Technocraft engineering labs.",
+    "RK TECHNOCRAFT is a product-based technology company designing, developing, and engineering proprietary digital products. Home of CampusGrow.",
   keywords: [
     "RK Technocraft",
     "CampusGrow",
+    "Product-Based Company",
     "Digital Products",
-    "Engineering Projects",
     "EdTech",
-    "Full-Stack Engineering",
-    "Applied AI",
+    "Software Engineering",
   ],
   authors: [{ name: "Rahim Khan", url: "https://rktechnocraft.com" }],
   openGraph: {
     title: "RK TECHNOCRAFT — Innovating Products • Building Projects",
     description:
-      "Ideas Deserve More Than Just Ideas. They Deserve Engineering. Explore RK Technocraft's digital products and flagship projects.",
+      "Ideas Deserve More Than Just Ideas. They Deserve Engineering. Discover CampusGrow and digital products by RK TECHNOCRAFT.",
     type: "website",
     locale: "en_US",
   },

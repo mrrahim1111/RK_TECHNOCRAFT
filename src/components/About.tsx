@@ -44,71 +44,47 @@ export default function About() {
           </p>
         </div>
 
-        {/* Project & Engineering Focus */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
-          {/* Focus 01 */}
-          <InteractiveCard className="glass-panel-silver-mint p-8 sm:p-10 rounded-3xl relative overflow-hidden group shadow-md hover:shadow-2xl">
-            <div className="absolute top-0 right-0 w-48 h-48 bg-[#43D6B0]/15 rounded-full blur-3xl group-hover:bg-[#43D6B0]/30 transition-all duration-500" />
-            <div className="flex items-center justify-between mb-6">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#43D6B0]/20 text-[#087E79] text-xs font-bold uppercase tracking-wider border border-[#43D6B0]/30">
-                Focus 01 &bull; Flagship Projects
+        {/* Product-Based Company Focus */}
+        <div className="mb-16">
+          <InteractiveCard className="glass-panel-silver-mint p-8 sm:p-10 lg:p-12 rounded-3xl relative overflow-hidden group shadow-md hover:shadow-2xl">
+            <div className="absolute top-0 right-0 w-56 h-56 bg-[#43D6B0]/15 rounded-full blur-3xl group-hover:bg-[#43D6B0]/30 transition-all duration-500" />
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+              <div className="lg:col-span-7">
+                <div className="flex items-center gap-4 mb-6">
+                  <div className="w-12 h-12 rounded-2xl overflow-hidden border-2 border-[#C7CED0] shadow-sm flex-shrink-0 group-hover:scale-110 group-hover:border-[#43D6B0] transition-all bg-[#08201B]">
+                    <Image
+                      src="/images/campusgrow-icon.png"
+                      alt="CampusGrow"
+                      width={48}
+                      height={48}
+                      className="object-cover w-full h-full"
+                    />
+                  </div>
+                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#43D6B0]/20 text-[#087E79] text-xs font-bold uppercase tracking-wider border border-[#43D6B0]/30">
+                    Product-Based Company &bull; In-House Engineering
+                  </div>
+                </div>
+                <h3 className="text-2xl sm:text-3xl font-extrabold text-[#102D29] mb-3 group-hover:text-[#087E79] transition-colors">
+                  Proprietary Digital Products
+                </h3>
+                <p className="text-[#405854] leading-relaxed text-sm sm:text-base">
+                  We conceptualize, engineer, and operate our own software products from scratch. Our flagship learning platform, <strong className="text-[#102D29]">CampusGrow</strong>, demonstrates our dedication to solving real problems with intuitive design and solid engineering.
+                </p>
               </div>
-              <div className="w-12 h-12 rounded-2xl overflow-hidden border-2 border-[#C7CED0] shadow-sm flex-shrink-0 group-hover:scale-110 group-hover:border-[#43D6B0] transition-all bg-[#08201B]">
-                <Image
-                  src="/images/campusgrow-icon.png"
-                  alt="CampusGrow"
-                  width={48}
-                  height={48}
-                  className="object-cover w-full h-full"
-                />
-              </div>
-            </div>
-            <h3 className="text-2xl sm:text-3xl font-extrabold text-[#102D29] mb-3 group-hover:text-[#087E79] transition-colors">
-              Proprietary Digital Projects
-            </h3>
-            <p className="text-[#405854] leading-relaxed mb-6 text-sm sm:text-base">
-              We conceptualize, engineer, and operate our own software projects from scratch. Our flagship learning platform, <strong className="text-[#102D29]">CampusGrow</strong>, demonstrates our dedication to solving real problems with intuitive design and solid engineering.
-            </p>
-            <div className="space-y-3">
-              <div className="flex items-center gap-3 text-sm text-[#102D29] font-medium p-2 rounded-xl bg-white/60 border border-[#C7CED0]/50 group-hover:border-[#43D6B0]/60 transition-colors">
-                <CheckCircle2 className="w-4 h-4 text-[#087E79] flex-shrink-0" />
-                <span>Deep domain-focused product design</span>
-              </div>
-              <div className="flex items-center gap-3 text-sm text-[#102D29] font-medium p-2 rounded-xl bg-white/60 border border-[#C7CED0]/50 group-hover:border-[#43D6B0]/60 transition-colors">
-                <CheckCircle2 className="w-4 h-4 text-[#087E79] flex-shrink-0" />
-                <span>Modern tech stacks built for longevity</span>
-              </div>
-              <div className="flex items-center gap-3 text-sm text-[#102D29] font-medium p-2 rounded-xl bg-white/60 border border-[#C7CED0]/50 group-hover:border-[#43D6B0]/60 transition-colors">
-                <CheckCircle2 className="w-4 h-4 text-[#087E79] flex-shrink-0" />
-                <span>Continuous feature evolution driven by actual usage</span>
-              </div>
-            </div>
-          </InteractiveCard>
 
-          {/* Focus 02 */}
-          <InteractiveCard className="glass-panel-silver-mint p-8 sm:p-10 rounded-3xl relative overflow-hidden group shadow-md hover:shadow-2xl">
-            <div className="absolute top-0 right-0 w-48 h-48 bg-[#087E79]/15 rounded-full blur-3xl group-hover:bg-[#087E79]/30 transition-all duration-500" />
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#087E79]/15 text-[#087E79] text-xs font-bold uppercase tracking-wider mb-6 border border-[#087E79]/20">
-              Focus 02 &bull; Engineering Lab
-            </div>
-            <h3 className="text-2xl sm:text-3xl font-extrabold text-[#102D29] mb-3 group-hover:text-[#087E79] transition-colors">
-              In-House Platforms &amp; R&amp;D
-            </h3>
-            <p className="text-[#405854] leading-relaxed mb-6 text-sm sm:text-base">
-              Beyond our flagship releases, our engineering lab experiments with full-stack architectures, applied AI systems, and practical developer tools — turning promising ideas into working, real-world projects.
-            </p>
-            <div className="space-y-3">
-              <div className="flex items-center gap-3 text-sm text-[#102D29] font-medium p-2 rounded-xl bg-white/60 border border-[#C7CED0]/50 group-hover:border-[#087E79]/60 transition-colors">
-                <CheckCircle2 className="w-4 h-4 text-[#087E79] flex-shrink-0" />
-                <span>Full-stack web platforms &amp; interactive tools</span>
-              </div>
-              <div className="flex items-center gap-3 text-sm text-[#102D29] font-medium p-2 rounded-xl bg-white/60 border border-[#C7CED0]/50 group-hover:border-[#087E79]/60 transition-colors">
-                <CheckCircle2 className="w-4 h-4 text-[#087E79] flex-shrink-0" />
-                <span>Applied AI workflows &amp; intelligent automation</span>
-              </div>
-              <div className="flex items-center gap-3 text-sm text-[#102D29] font-medium p-2 rounded-xl bg-white/60 border border-[#C7CED0]/50 group-hover:border-[#087E79]/60 transition-colors">
-                <CheckCircle2 className="w-4 h-4 text-[#087E79] flex-shrink-0" />
-                <span>High-velocity prototypes evolved into full products</span>
+              <div className="lg:col-span-5 space-y-3">
+                <div className="flex items-center gap-3 text-sm text-[#102D29] font-medium p-3 rounded-xl bg-white/70 border border-[#C7CED0]/60 group-hover:border-[#43D6B0]/60 transition-colors">
+                  <CheckCircle2 className="w-4 h-4 text-[#087E79] flex-shrink-0" />
+                  <span>Deep domain-focused product design</span>
+                </div>
+                <div className="flex items-center gap-3 text-sm text-[#102D29] font-medium p-3 rounded-xl bg-white/70 border border-[#C7CED0]/60 group-hover:border-[#43D6B0]/60 transition-colors">
+                  <CheckCircle2 className="w-4 h-4 text-[#087E79] flex-shrink-0" />
+                  <span>Modern tech stacks built for longevity</span>
+                </div>
+                <div className="flex items-center gap-3 text-sm text-[#102D29] font-medium p-3 rounded-xl bg-white/70 border border-[#C7CED0]/60 group-hover:border-[#43D6B0]/60 transition-colors">
+                  <CheckCircle2 className="w-4 h-4 text-[#087E79] flex-shrink-0" />
+                  <span>Continuous feature evolution driven by actual usage</span>
+                </div>
               </div>
             </div>
           </InteractiveCard>
@@ -134,7 +110,7 @@ export default function About() {
             </div>
             <h4 className="text-xl font-bold text-[#102D29] mb-3 group-hover:text-[#087E79] transition-colors">Our Mission</h4>
             <p className="text-sm text-[#405854] leading-relaxed">
-              To transform raw concepts into resilient, scalable digital projects by uniting product vision, modern architectural practices, and applied intelligence.
+              To transform raw concepts into resilient, scalable digital products by uniting product vision, modern architectural practices, and engineering discipline.
             </p>
           </InteractiveCard>
 

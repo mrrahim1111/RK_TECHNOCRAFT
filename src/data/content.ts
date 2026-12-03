@@ -11,7 +11,7 @@ export interface ProductItem {
   statement: string;
   vision: string;
   motto: string;
-  status: "Flagship Live" | "In Development" | "Research & Lab";
+  status: "Flagship Live" | "In Development";
   description: string;
   pillars: {
     word: string;
@@ -42,7 +42,7 @@ export const siteConfig = {
     "We design, develop and engineer proprietary digital products and purposeful software projects built for real-world impact.",
   aboutHeadline: "Engineering Ideas Into Impact.",
   aboutSummary:
-    "RK TECHNOCRAFT is a modern technology studio dedicated to building proprietary digital products and engineering original software projects from the ground up.",
+    "RK TECHNOCRAFT is a product-based technology company dedicated to designing, engineering, and operating original digital products for real-world impact.",
   founder: {
     name: "Rahim Khan",
     role: "Founder",
@@ -53,9 +53,9 @@ export const siteConfig = {
       instagram: "https://www.instagram.com/mr_rahim_1111/"
     },
     note: [
-      "When we founded RK TECHNOCRAFT, the vision was clear: to build an authentic engineering studio focused on creating meaningful digital products and ambitious technology projects from the ground up.",
-      "In a technology landscape full of hype, lasting impact comes from dependable architectures, clean design, and purpose-built engineering. Through flagship projects like CampusGrow and our ongoing product labs, our standard remains uncompromising.",
-      "We treat every line of code, every system design, and every product interaction as an engineering craft — turning bold ideas into live, scalable projects."
+      "When we founded RK TECHNOCRAFT, the vision was clear: to build an authentic product-based technology company focused on creating meaningful digital products that solve real-world problems.",
+      "In a technology landscape full of hype, lasting impact comes from dependable architectures, clean design, and purpose-built engineering. Through our flagship product CampusGrow, our standard remains uncompromising.",
+      "We treat every line of code, every system design, and every product interaction as an engineering craft — turning bold ideas into live, scalable products."
     ]
   },
   socials: {

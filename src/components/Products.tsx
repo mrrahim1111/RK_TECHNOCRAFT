@@ -473,7 +473,7 @@ export default function Products() {
                         <span className="w-2 h-2 rounded-full bg-[#43D6B0]" />
                         <span>Sync Engine: Active</span>
                       </span>
-                      <span>RK Technocraft Project Labs</span>
+                      <span>RK Technocraft</span>
                     </div>
                   </div>
                 </div>

@@ -11,9 +11,9 @@
 
 ## 🏛️ Corporate Overview
 
-**RK TECHNOCRAFT** is a modern technology studio dedicated to building proprietary digital products and engineering original software projects from the ground up.
+**RK TECHNOCRAFT** is a product-based technology company dedicated to designing, developing, and operating proprietary digital products from the ground up.
 
-Founded with an engineering-first philosophy, we reject superficial hype cycles. Instead, we conceptualize, architect, engineer, and operate robust digital platforms designed for longevity, high performance, and real-world impact.
+Founded with an engineering-first philosophy, we reject superficial hype cycles. Instead, we conceptualize, architect, engineer, and scale robust digital products designed for longevity, high performance, and real-world impact.
 
 ```
                               ┌─────────────────────────────────────────┐
@@ -21,27 +21,22 @@ Founded with an engineering-first philosophy, we reject superficial hype cycles.
                               │ INNOVATING PRODUCTS • BUILDING PROJECTS │
                               └────────────────────┬────────────────────┘
                                                    │
-                   ┌───────────────────────────────┴───────────────────────────────┐
-                   │                                                               │
-     ▼───────────────────────────▼                                   ▼───────────────────────────▼
-     FOCUS 01: FLAGSHIP PROJECTS                                     FOCUS 02: ENGINEERING LAB
-   Proprietary In-House Software                                   Applied AI & Full-Stack R&D
-   • CampusGrow (Flagship EdTech)                                  • Full-Stack Web Platforms
-   • Independent Digital Assets                                    • Applied AI & RAG Systems
-   • Continuous Product Evolution                                  • High-Velocity Prototypes
+                                                   ▼
+                                     PROPRIETARY DIGITAL PRODUCTS
+                                 • CampusGrow (Flagship EdTech Platform)
+                                 • Deep Domain-Focused Product Design
+                                 • Full-Stack Architecture & Evolution
 ```
 
 ---
 
-## 🧭 Our Project-First Approach
+## 🧭 Product-First Philosophy
 
-RK TECHNOCRAFT focuses exclusively on designing, building, and scaling its own software projects:
+RK TECHNOCRAFT operates purely as a product-based company focused on building and evolving its own software platforms:
 
-### 1. Focus 01 — Flagship Digital Projects
-We conceptualize, engineer, and operate our own software platforms from scratch. We solve authentic, deep-domain problems, taking full responsibility for product strategy, UX architecture, engineering rigor, and continuous evolution.
-
-### 2. Focus 02 — Engineering Lab & R&D
-Our engineering lab explores modern web architectures, applied AI systems, and practical developer tools — transforming promising concepts into working, production-ready projects.
+- **End-to-End Ownership:** We conceptualize, design, engineer, and maintain our own digital products in-house.
+- **Real-World Problem Solving:** Every product is built to bridge real gaps with clean UX and dependable engineering.
+- **Continuous Iteration:** Features and architectures evolve continuously based on real user feedback and usage.
 
 ---
 
@@ -73,23 +68,11 @@ Engineering education should be more than attending lectures, memorizing concept
 
 ---
 
-## ⚡ Engineering Stack & Capabilities
+## ⚡ Product Engineering Stack
 
-### 1. Full-Stack Web & Platform Engineering
-- **Architecture:** Monorepos, event-driven APIs, serverless backends, edge-computed frontends.
-- **Web & Mobile:** Next.js (App Router), React, TypeScript, React Native, Tailwind CSS.
-- **Databases & Storage:** PostgreSQL, Redis, Supabase, Prisma, scalable schema migrations.
-- **Reliability:** Automated CI/CD pipelines, containerization (Docker), zero-downtime rollouts.
-
-### 2. Applied AI, RAG & Intelligent Workflows
-- **RAG Systems:** Vector database integrations (Pinecone, pgvector), chunking strategies, hybrid search.
-- **Multi-Agent Orchestration:** Deterministic and autonomous agent workflows connected to structured data stores.
-- **Privacy & Guardrails:** Privacy-first inference, structured evaluations, and grounded retrieval.
-- **Operational Automation:** Intelligent ETL pipelines, document extraction, and workflow augmentation.
-
-### 3. Rapid Prototyping & Product Labs
-- **Speed to Launch:** Functional, production-standard prototypes built and iterated in-house.
-- **Modular Foundations:** Clean, extensible architectures built for seamless horizontal scaling.
+- **Web & Frontend:** Next.js (App Router), React, TypeScript, Tailwind CSS.
+- **Databases & Backend:** PostgreSQL, Supabase, Node.js, RESTful APIs, scalable schema migrations.
+- **Reliability & Delivery:** Automated CI/CD pipelines, production telemetry, zero-downtime deployments.
 
 ---
 

@@ -200,7 +200,7 @@ export default function Hero() {
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-[#C7CED0] text-xs font-semibold text-[#102D29] shadow-xs hover:border-[#43D6B0] hover:shadow-md hover:shadow-[#43D6B0]/20 hover:-translate-y-0.5 transition-all duration-300 group cursor-pointer"
           >
             <span className="w-2 h-2 rounded-full bg-[#43D6B0] group-hover:scale-125 transition-transform" />
-            <span className="group-hover:text-[#087E79] transition-colors">Applied AI &amp; Product Labs</span>
+            <span className="group-hover:text-[#087E79] transition-colors">In-House Product Engineering</span>
             <span className="text-[10px] text-[#5A7370] opacity-0 group-hover:opacity-100 transition-opacity">&rarr;</span>
           </a>
 
